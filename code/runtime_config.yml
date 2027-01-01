@@ -1,0 +1,18 @@
+job_strategy: sequential
+
+max_concurrent_jobs: 70
+
+max_launches_per_cycle: 4
+
+refresh_time: 1
+
+memory_guard_enabled: true
+
+min_available_memory_gb: 24
+min_available_memory_percent: 10
+
+terminate_on_critical_memory: true
+critical_available_memory_gb: 12
+critical_available_memory_percent: 5
+
+is_gen_debug: false
